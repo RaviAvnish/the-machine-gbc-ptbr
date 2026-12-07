@@ -2,7 +2,7 @@
 
 **Traduzido por: Ravi_Avnish**
 
-Patch **100% traduzido para Português Brasileiro** do clássico moderno *The Machine* (Game Boy Color), feito por um grande fã da obra com o objetivo de tornar essa experiência inesquecível acessível para quem não domina o inglês — sem fins lucrativos e sem perder nada do que torna o jogo especial.
+Oi! Eu sou o **Ravi_Avnish**, sou um grande fã dessa obra incrível que é *The Machine* e criei este patch com a tradução **100% completa para Português Brasileiro**. Como o jogo tem muito texto e uma história cheia de escolhas, muita gente aqui no Brasil acaba não conseguindo aproveitar por causa da barreira do inglês — então fiz esse projeto por puro carinho ao jogo e sem nenhum fim lucrativo, para que mais pessoas possam viver essa experiência por completo.
 
 > [!IMPORTANT]
 > **Este repositório NÃO contém nenhuma ROM do jogo.**
@@ -10,18 +10,26 @@ Patch **100% traduzido para Português Brasileiro** do clássico moderno *The Ma
 
 ---
 
-## Sobre a Tradução (100% Completa)
-* **Fidelidade total à experiência original:** Todos os **7.707 textos ativos** do jogo foram traduzidos e revisados — diálogos, dezenas de rotas e mais de 25 finais, menus, jornais, conquistas e pistas de puzzles.
-* **Peso, intenção e estilo preservados:** Cada fala foi adaptada respeitando o impacto dramático, a acidez satírica, o ritmo das conversas, gírias, rimas e trocadilhos originais, sem cortes bruscos que estraguem a imersão.
-* **Suporte a múltiplas páginas (`<PAGE>`):** Quando uma frase em português precisava de mais espaço para manter o sentido e o peso original, foi implementada paginação nativa em Assembly (SM83) na caixa de diálogo — basta apertar **A** para continuar lendo naturalmente.
-* **Fonte 8×8 adaptada com `Ç`, `ç` e acentuação:** Os caracteres em português foram desenhados diretamente na grade pixel-art `8×8` original do jogo, mantendo a estética autêntica de Game Boy Color.
-* **100% fiel ao hardware (2 MB):** Mantém os exatos **2 MB** originais da ROM, rodando perfeitamente em **Game Boy Color real**, *flashcarts*, Analogue Pocket e qualquer emulador (BGB, SameBoy, mGBA, RetroArch, etc.).
+## Sobre a Minha Tradução (100% Completa)
+* **Experiência preservada:** Traduzi todos os **7.707 textos ativos** do jogo — todos os diálogos, rotas, mais de 25 finais, menus, jornais, conquistas e pistas de puzzles.
+* **Peso, intenção e estilo:** Tive todo o cuidado de manter o impacto das falas, o humor ácido, as gírias, as rimas e os trocadilhos originais, evitando cortes secos que estragassem a imersão.
+* **Múltiplas páginas de diálogo (`<PAGE>`):** Sempre que uma frase em português ficava maior para manter o sentido e o peso original, adicionei paginação nativa em Assembly (SM83) dentro da caixa de diálogo — basta apertar **A** para continuar lendo naturalmente.
+* **Fonte 8×8 com `Ç`, `ç` e acentos:** Desenhei os caracteres em português diretamente na grade pixel-art `8×8` original do jogo para manter a estética clássica do Game Boy Color.
+* **Compatível com hardware real (2 MB):** A ROM final continua com os exatos **2 MB** originais, rodando perfeitamente em **Game Boy Color real**, *flashcarts*, Analogue Pocket e qualquer emulador (BGB, SameBoy, mGBA, RetroArch, etc.).
+
+---
+
+## Testes, Bugs e Contato
+Como o jogo tem muitas rotas e finais diferentes, **peço que você teste e entre em contato comigo caso encontre qualquer bug, glitch visual, texto cortado ou erro de tradução!**
+
+* **Aqui pelo GitHub:** Abra uma **Issue** na aba *Issues* deste repositório informando em qual cena/capítulo o erro aconteceu (se puder mandar um print, ajuda muito!).
+* **Contato direto:** Pode me chamar também pelo meu perfil **[@RaviAvnish](https://github.com/RaviAvnish)**.
 
 ---
 
 ## Créditos
 * **Obra Original:** *The Machine* — criado por **Ben Jelter** e publicado pela **Incube8 Games**
-* **Tradução PT-BR, Revisão e Direção do Projeto:** **Ravi_Avnish** *(projeto de fã sem fins lucrativos e sem afiliação comercial)*
+* **Tradução PT-BR, Revisão e Direção:** **Ravi_Avnish** *(projeto independente de fã, gratuito e sem afiliação comercial)*
 
 ---
 
