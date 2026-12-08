@@ -27,12 +27,6 @@ Como o jogo tem muitas rotas e finais diferentes, **peço que você teste e entr
 
 ---
 
-## Créditos
-* **Obra Original:** *The Machine* — criado por **Ben Jelter** e publicado pela **Incube8 Games**
-* **Tradução PT-BR, Revisão e Direção:** **Ravi_Avnish** *(projeto independente de fã, gratuito e sem afiliação comercial)*
-
----
-
 ## Verificação da ROM Original (antes de aplicar o patch)
 O patch `The Machine (PT-BR).bps` deve ser aplicado sobre a ROM original com os seguintes dados:
 * **Tamanho:** `2.097.152 bytes` (2 MB)
