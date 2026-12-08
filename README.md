@@ -6,7 +6,12 @@ Oi! Eu sou o **Ravi_Avnish**, sou um grande fã dessa obra incrível que é *The
 
 > [!IMPORTANT]
 > **Este repositório NÃO contém nenhuma ROM do jogo.**
-> Para jogar em português, você precisa possuir uma cópia original de *The Machine* (adquirida oficialmente na página do autor no **itch.io** ou na **Incube8 Games**) e aplicar o patch `.bps` nela.
+> Para jogar em português, você precisa possuir uma cópia original de *The Machine* e aplicar o patch `.bps` nela.
+>
+> **Onde adquirir o jogo oficial e apoiar o criador:**
+> * **Site Oficial:** https://themachinegame.com
+> * **Loja Oficial (Incube8 Games — Digital e Cartucho Físico):** https://incube8games.com/products/the-machine-gbc
+> * **Página do Autor (Ben Jelter no itch.io):** https://benjelter.itch.io/the-machine
 
 ---
 
@@ -24,6 +29,12 @@ Como o jogo tem muitas rotas e finais diferentes, **peço que você teste e entr
 
 * **Aqui pelo GitHub:** Abra uma **Issue** na aba *Issues* deste repositório informando em qual cena/capítulo o erro aconteceu (se puder mandar um print, ajuda muito!).
 * **Contato direto:** Pode me chamar também pelo meu perfil **[@RaviAvnish](https://github.com/RaviAvnish)**.
+
+---
+
+## Créditos
+* **Obra Original:** *The Machine* — criado por **Ben Jelter** e publicado pela **Incube8 Games**
+* **Tradução PT-BR, Revisão e Direção:** **Ravi_Avnish** *(projeto independente de fã, gratuito e sem afiliação comercial)*
 
 ---
 
