@@ -39,13 +39,24 @@ Como o jogo tem muitas rotas e finais diferentes, **peço que você teste e entr
 ---
 
 ## Verificação da ROM Original (antes de aplicar o patch)
-O patch `The Machine (PT-BR).bps` deve ser aplicado sobre a ROM original com os seguintes dados:
+
+### Versão Principal — v1.2.2 / Incube8 Games (`The Machine (PT-BR).bps`)
+O patch principal `The Machine (PT-BR).bps` deve ser aplicado sobre a ROM oficial atual (`The Machine (U) [C].gbc` — v1.2.2 / Incube8 Games) com os seguintes dados:
+* **Tamanho:** `2.097.152 bytes` (2 MB)
+* **CRC32:** `2982E9CC`
+* **MD5:** `FF2D94F1BC58472C3115E96F7A33F6DF`
+* **SHA-1:** `EE5947590E71C907CFA77E1595C49057C4878EB8`
+
+*(Após aplicar o patch, a ROM gerada terá **exatos 2 MB** e CRC32 `C5B753CF`).*
+
+### Versão Legada — Revisão Anterior (`The Machine (PT-BR) [Legacy DA01EB3E].bps`)
+Se a sua ROM for de uma revisão anterior com os dados abaixo, utilize o arquivo secundário `The Machine (PT-BR) [Legacy DA01EB3E].bps` disponível na Release:
 * **Tamanho:** `2.097.152 bytes` (2 MB)
 * **CRC32:** `DA01EB3E`
 * **MD5:** `AB53EF7CCB86B83FAC22366979675ACB`
 * **SHA-1:** `CD9A27077BA7ED49D2F2878577CB6FF005D6F785`
 
-*(Após aplicar o patch, a ROM gerada terá **exatos 2 MB** e CRC32 `D6D0BB01`).*
+*(Após aplicar o patch legado, a ROM gerada terá **exatos 2 MB** e CRC32 `D6D0BB01`).*
 
 ---
 
@@ -53,16 +64,16 @@ O patch `The Machine (PT-BR).bps` deve ser aplicado sobre a ROM original com os 
 
 ### Opção 1: Pelo navegador (sem instalar nada — PC e celular)
 1. Acesse um patcher online de BPS (ex.: **RomPatcher.js**).
-2. Em **ROM file**, selecione a sua `The Machine.gbc` original.
+2. Em **ROM file**, selecione a sua `The Machine (U) [C].gbc` original.
 3. Em **Patch file**, selecione o arquivo `The Machine (PT-BR).bps`.
 4. Clique em **Apply patch** e baixe o jogo traduzido!
 
 ### Opção 2: No Windows (usando o aplicador incluso)
-1. Baixe os arquivos da **Release v1.0** e extraia tudo em uma pasta.
-2. Coloque a sua ROM original `The Machine.gbc` dentro da mesma pasta (ou arraste ela para cima de `Aplicar_Traducao.bat`).
+1. Baixe os arquivos da **Release v1.1** e extraia tudo em uma pasta.
+2. Coloque a sua ROM original `The Machine (U) [C].gbc` dentro da mesma pasta (ou arraste ela para cima de `Aplicar_Traducao.bat`).
 3. Dê dois cliques em `Aplicar_Traducao.bat` *(requer Python 3 instalado)*.
-4. O arquivo `The Machine (PT-BR).gbc` será gerado e validado automaticamente.
+4. O arquivo `The Machine (PT-BR).gbc` será gerado e validado automaticamente *(o script também detecta automaticamente se a sua ROM for a revisão `DA01EB3E` e seleciona o patch legado)*.
 
 ### Opção 3: Floating IPS (Flips) ou RetroArch
-* **Flips:** Abra o programa → **Apply Patch** → escolha `The Machine (PT-BR).bps` → escolha sua `The Machine.gbc` → salve como `The Machine (PT-BR).gbc`.
+* **Flips:** Abra o programa → **Apply Patch** → escolha `The Machine (PT-BR).bps` → escolha sua `The Machine (U) [C].gbc` → salve como `The Machine (PT-BR).gbc`.
 * **RetroArch / Soft-Patch:** Coloque o arquivo `.bps` na mesma pasta da ROM original com exatamente o mesmo nome do arquivo da ROM.
