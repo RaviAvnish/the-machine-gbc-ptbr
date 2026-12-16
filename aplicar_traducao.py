@@ -1,9 +1,9 @@
 """
 Aplicador de Patch BPS (Zero Dependencias) — The Machine (PT-BR)
 Uso:
-  1. Coloque sua ROM original 'The Machine.gbc' na mesma pasta e execute este script, OU
-  2. Arraste o arquivo 'The Machine.gbc' para cima de 'Aplicar_Traducao.bat', OU
-  3. python aplicar_traducao.py "caminho/para/The Machine.gbc"
+  1. Coloque sua ROM original 'The Machine (U) [C].gbc' na mesma pasta e execute este script, OU
+  2. Arraste o arquivo 'The Machine (U) [C].gbc' para cima de 'Aplicar_Traducao.bat', OU
+  3. python aplicar_traducao.py "caminho/para/The Machine (U) [C].gbc"
 """
 
 import os
@@ -13,6 +13,7 @@ import zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_BPS = os.path.join(HERE, "The Machine (PT-BR).bps")
+LEGACY_BPS = os.path.join(HERE, "The Machine (PT-BR) [Legacy DA01EB3E].bps")
 DEFAULT_OUT = os.path.join(HERE, "The Machine (PT-BR).gbc")
 
 
@@ -97,9 +98,10 @@ def apply_bps(source: bytes, patch: bytes) -> bytes:
 def find_source_rom() -> str | None:
     if len(sys.argv) > 1 and sys.argv[1].strip():
         return os.path.abspath(sys.argv[1].strip().strip('"'))
-    candidate = os.path.join(HERE, "The Machine.gbc")
-    if os.path.isfile(candidate):
-        return candidate
+    for name in ("The Machine (U) [C].gbc", "The Machine.gbc"):
+        candidate = os.path.join(HERE, name)
+        if os.path.isfile(candidate):
+            return candidate
     for fname in os.listdir(HERE):
         if fname.lower().endswith(".gbc") and "pt-br" not in fname.lower():
             return os.path.join(HERE, fname)
@@ -114,14 +116,18 @@ def main() -> int:
 
     src_path = find_source_rom()
     if not src_path or not os.path.isfile(src_path):
-        print("[AVISO] ROM original 'The Machine.gbc' nao encontrada nesta pasta.")
+        print("[AVISO] ROM original 'The Machine (U) [C].gbc' nao encontrada nesta pasta.")
         print("Coloque sua ROM original legalmente adquirida aqui ou arraste-a sobre 'Aplicar_Traducao.bat'.")
         return 1
 
     print(f"Lendo ROM original : {src_path}")
     with open(src_path, "rb") as f:
         source = f.read()
-    with open(DEFAULT_BPS, "rb") as f:
+
+    src_crc = zlib.crc32(source) & 0xFFFFFFFF
+    bps_path = LEGACY_BPS if (src_crc == 0xDA01EB3E and os.path.isfile(LEGACY_BPS)) else DEFAULT_BPS
+    print(f"Usando patch       : {os.path.basename(bps_path)}")
+    with open(bps_path, "rb") as f:
         patch = f.read()
 
     try:
